@@ -5,21 +5,21 @@
 class Goccc < Formula
   desc "Fast, zero-dependency CLI cost calculator and statusline for Claude Code"
   homepage "https://github.com/backstabslash/goccc"
-  version "0.3.9"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/backstabslash/goccc/releases/download/v0.3.9/goccc_0.3.9_darwin_amd64.tar.gz"
-      sha256 "4ce5bf7efdb281d212448c95c7e39b89e06f713aac36537ba3739d4ebf612208"
+      url "https://github.com/backstabslash/goccc/releases/download/v0.4.0/goccc_0.4.0_darwin_amd64.tar.gz"
+      sha256 "842eff9941eb93204e73d62b4ac17abe24a616b831d64e3f19d0ad532210e7df"
 
       define_method(:install) do
         bin.install "goccc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/backstabslash/goccc/releases/download/v0.3.9/goccc_0.3.9_darwin_arm64.tar.gz"
-      sha256 "5a7b16ea4f037000ece55f69ba5657c1d2da21791845a9654f5fa914789e026d"
+      url "https://github.com/backstabslash/goccc/releases/download/v0.4.0/goccc_0.4.0_darwin_arm64.tar.gz"
+      sha256 "058833742454bc2fc2e2d63fba6b8ad337c15b13f0bd318a3a862d197e26accd"
 
       define_method(:install) do
         bin.install "goccc"
@@ -29,15 +29,15 @@ class Goccc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/backstabslash/goccc/releases/download/v0.3.9/goccc_0.3.9_linux_amd64.tar.gz"
-      sha256 "8e669b532a8a38f15ece8ae04a6ab46f6b6022ad7c9ef73fa5c3d74c42e8f4fa"
+      url "https://github.com/backstabslash/goccc/releases/download/v0.4.0/goccc_0.4.0_linux_amd64.tar.gz"
+      sha256 "13e426ec01f0deb77a4a1da9398975cb3df640b0bf5ca7b60f6f66a5f6aadc5b"
       define_method(:install) do
         bin.install "goccc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/backstabslash/goccc/releases/download/v0.3.9/goccc_0.3.9_linux_arm64.tar.gz"
-      sha256 "e5e06d9706fb3e943248b2ea93138cd38a676767af46210a242d0fa5673058a2"
+      url "https://github.com/backstabslash/goccc/releases/download/v0.4.0/goccc_0.4.0_linux_arm64.tar.gz"
+      sha256 "9869b8721f7031680198b37cf4adc56355a0254e6ef45af4ee656ee75e3bd9f4"
       define_method(:install) do
         bin.install "goccc"
       end
